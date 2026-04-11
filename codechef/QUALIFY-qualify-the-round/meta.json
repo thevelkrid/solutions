@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "QUALIFY",
+  "contest": "PRACTICE",
+  "slug": "qualify-the-round",
+  "title": "Qualify the round",
+  "url": "https://www.codechef.com/problems/QUALIFY",
+  "rating": 594,
+  "topics": [
+    {
+      "name": "Arithmetic",
+      "slug": "arithmetic"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1260947724,
+    "solvedAt": "2026-04-11T20:21:42Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1260947724,
+      "solvedAt": "2026-04-11T20:21:00Z"
+    }
+  ]
+}

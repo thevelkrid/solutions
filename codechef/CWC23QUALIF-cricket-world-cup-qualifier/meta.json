@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CWC23QUALIF",
+  "contest": "PRACTICE",
+  "slug": "cricket-world-cup-qualifier",
+  "title": "Cricket World Cup Qualifier",
+  "url": "https://www.codechef.com/problems/CWC23QUALIF",
+  "rating": 203,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1260938572,
+    "solvedAt": "2026-04-11T19:34:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1260938572,
+      "solvedAt": "2026-04-11T19:34:00Z"
+    }
+  ]
+}

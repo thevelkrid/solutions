@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHEAPFOOD",
+  "contest": "PRACTICE",
+  "slug": "best-coupon",
+  "title": "Best Coupon",
+  "url": "https://www.codechef.com/problems/CHEAPFOOD",
+  "rating": 496,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1260946330,
+    "solvedAt": "2026-04-11T20:14:02Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1260946330,
+      "solvedAt": "2026-04-11T20:14:00Z"
+    }
+  ]
+}
