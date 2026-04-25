@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "FLOW009",
+  "contest": "PRACTICE",
+  "slug": "total-expenses",
+  "title": "Total Expenses",
+  "url": "https://www.codechef.com/problems/FLOW009",
+  "rating": 861,
+  "topics": [
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Data Types",
+      "slug": "data-types"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1261212178,
+    "solvedAt": "2026-04-12T13:55:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1261212178,
+      "solvedAt": "2026-04-12T13:55:00Z"
+    }
+  ]
+}

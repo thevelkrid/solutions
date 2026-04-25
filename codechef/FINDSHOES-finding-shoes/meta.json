@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "FINDSHOES",
+  "contest": "PRACTICE",
+  "slug": "finding-shoes",
+  "title": "Finding Shoes",
+  "url": "https://www.codechef.com/problems/FINDSHOES",
+  "rating": 646,
+  "topics": [
+    {
+      "name": "Inbuilt functions",
+      "slug": "inbuilt-functions"
+    },
+    {
+      "name": "Arithmetic",
+      "slug": "arithmetic"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1267841921,
+    "solvedAt": "2026-04-25T16:26:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1267841921,
+      "solvedAt": "2026-04-25T16:26:00Z"
+    }
+  ]
+}

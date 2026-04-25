@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "GOODWEAT",
+  "contest": "PRACTICE",
+  "slug": "good-weather",
+  "title": "Good Weather",
+  "url": "https://www.codechef.com/problems/GOODWEAT",
+  "rating": 835,
+  "topics": [
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Brute Force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1261246459,
+    "solvedAt": "2026-04-12T15:39:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1261246459,
+      "solvedAt": "2026-04-12T15:39:00Z"
+    }
+  ]
+}

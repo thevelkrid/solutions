@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BMI",
+  "contest": "PRACTICE",
+  "slug": "body-mass-index",
+  "title": "Body Mass Index",
+  "url": "https://www.codechef.com/problems/BMI",
+  "rating": 845,
+  "topics": [
+    {
+      "name": "Case work",
+      "slug": "case-work"
+    },
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1261252477,
+    "solvedAt": "2026-04-12T15:55:50Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.02 s",
+    "runtimeMs": 20,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1261252477,
+      "solvedAt": "2026-04-12T15:55:00Z"
+    }
+  ]
+}
