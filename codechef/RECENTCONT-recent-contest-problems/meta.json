@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "RECENTCONT",
+  "contest": "PRACTICE",
+  "slug": "recent-contest-problems",
+  "title": "Recent contest problems",
+  "url": "https://www.codechef.com/problems/RECENTCONT",
+  "rating": 793,
+  "topics": [
+    {
+      "name": "Arrays",
+      "slug": "arrays"
+    },
+    {
+      "name": "Data Structures",
+      "slug": "data-structures"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1261064121,
+    "solvedAt": "2026-04-12T06:19:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1261064121,
+      "solvedAt": "2026-04-12T06:19:00Z"
+    }
+  ]
+}

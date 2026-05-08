@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BOBBANK",
+  "contest": "PRACTICE",
+  "slug": "bob-at-the-bank",
+  "title": "Bob at the Bank",
+  "url": "https://www.codechef.com/problems/BOBBANK",
+  "rating": 481,
+  "topics": [
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1274311352,
+    "solvedAt": "2026-05-08T11:24:27Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1274311352,
+      "solvedAt": "2026-05-08T11:24:00Z"
+    }
+  ]
+}

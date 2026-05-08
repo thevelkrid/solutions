@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHEFCHOCO",
+  "contest": "PRACTICE",
+  "slug": "chef-and-chocolates",
+  "title": "Chef and Chocolates",
+  "url": "https://www.codechef.com/problems/CHEFCHOCO",
+  "rating": 492,
+  "topics": [
+    {
+      "name": "Arithmetic",
+      "slug": "arithmetic"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1274307725,
+    "solvedAt": "2026-05-08T11:10:35Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1274307725,
+      "solvedAt": "2026-05-08T11:10:00Z"
+    }
+  ]
+}
