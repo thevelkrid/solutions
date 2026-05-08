@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BUILDINGRACE",
+  "contest": "PRACTICE",
+  "slug": "building-race",
+  "title": "Building Race",
+  "url": "https://www.codechef.com/problems/BUILDINGRACE",
+  "rating": 739,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1274390532,
+    "solvedAt": "2026-05-08T16:05:09Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1274390532,
+      "solvedAt": "2026-05-08T16:05:00Z"
+    }
+  ]
+}
