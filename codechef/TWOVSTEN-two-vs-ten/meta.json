@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "TWOVSTEN",
+  "contest": "PRACTICE",
+  "slug": "two-vs-ten",
+  "title": "Two vs Ten",
+  "url": "https://www.codechef.com/problems/TWOVSTEN",
+  "rating": 936,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1268201770,
+    "solvedAt": "2026-04-26T11:28:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1268201770,
+      "solvedAt": "2026-04-26T11:28:00Z"
+    }
+  ]
+}

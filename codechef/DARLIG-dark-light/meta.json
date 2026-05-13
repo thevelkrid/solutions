@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DARLIG",
+  "contest": "PRACTICE",
+  "slug": "dark-light",
+  "title": "Dark Light",
+  "url": "https://www.codechef.com/problems/DARLIG",
+  "rating": 994,
+  "topics": [
+    {
+      "name": "Case work",
+      "slug": "case-work"
+    },
+    {
+      "name": "Special",
+      "slug": "special"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1274442089,
+    "solvedAt": "2026-05-08T18:42:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.15 s",
+    "runtimeMs": 150,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1274442089,
+      "solvedAt": "2026-05-08T18:42:00Z"
+    }
+  ]
+}
