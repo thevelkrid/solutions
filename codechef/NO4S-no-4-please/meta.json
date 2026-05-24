@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "NO4S",
+  "contest": "PRACTICE",
+  "slug": "no-4-please",
+  "title": "No 4 Please",
+  "url": "https://www.codechef.com/problems/NO4S",
+  "rating": 993,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start213",
+      "slug": "start213"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1281481867,
+    "solvedAt": "2026-05-24T19:09:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1281481867,
+      "solvedAt": "2026-05-24T19:09:00Z"
+    }
+  ]
+}
