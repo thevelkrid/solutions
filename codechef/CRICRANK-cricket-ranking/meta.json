@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CRICRANK",
+  "contest": "PRACTICE",
+  "slug": "cricket-ranking",
+  "title": "Cricket Ranking",
+  "url": "https://www.codechef.com/problems/CRICRANK",
+  "rating": 966,
+  "topics": [
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Brute Force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1282906574,
+    "solvedAt": "2026-05-28T20:08:40Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1282906574,
+      "solvedAt": "2026-05-28T20:08:00Z"
+    }
+  ]
+}
