@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "RUNCHASE",
+  "contest": "START241D",
+  "slug": "run-chase",
+  "title": "Run Chase",
+  "url": "https://www.codechef.com/problems/RUNCHASE",
+  "rating": 172,
+  "topics": [
+    {
+      "name": "start241",
+      "slug": "start241"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1285346298,
+    "solvedAt": "2026-06-03T14:33:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1285346298,
+      "solvedAt": "2026-06-03T14:33:00Z"
+    }
+  ]
+}

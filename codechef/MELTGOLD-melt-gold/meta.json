@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MELTGOLD",
+  "contest": "PRACTICE",
+  "slug": "melt-gold",
+  "title": "Melt Gold",
+  "url": "https://www.codechef.com/problems/MELTGOLD",
+  "rating": 835,
+  "topics": [
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1284866938,
+    "solvedAt": "2026-06-02T18:12:13Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.23 s",
+    "runtimeMs": 230,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1284866938,
+      "solvedAt": "2026-06-02T18:12:00Z"
+    }
+  ]
+}
