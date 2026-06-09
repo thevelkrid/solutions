@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "FRGAME",
+  "contest": "PRACTICE",
+  "slug": "game-between-friends",
+  "title": "Game between friends",
+  "url": "https://www.codechef.com/problems/FRGAME",
+  "rating": 991,
+  "topics": [
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1287309560,
+    "solvedAt": "2026-06-08T17:44:05Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1281491142,
+      "solvedAt": "2026-05-24T20:04:00Z"
+    },
+    {
+      "id": 1287309560,
+      "solvedAt": "2026-06-08T17:44:00Z"
+    }
+  ]
+}

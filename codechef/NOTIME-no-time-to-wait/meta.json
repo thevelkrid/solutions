@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "NOTIME",
+  "contest": "PRACTICE",
+  "slug": "no-time-to-wait",
+  "title": "No Time to Wait",
+  "url": "https://www.codechef.com/problems/NOTIME",
+  "rating": 932,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Brute Force",
+      "slug": "brute-force"
+    },
+    {
+      "name": "Implementation",
+      "slug": "implementation"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1286201311,
+    "solvedAt": "2026-06-05T17:14:14Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1286201311,
+      "solvedAt": "2026-06-05T17:14:00Z"
+    }
+  ]
+}

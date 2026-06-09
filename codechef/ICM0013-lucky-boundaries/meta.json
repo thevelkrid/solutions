@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ICM0013",
+  "contest": "PRACTICE",
+  "slug": "lucky-boundaries",
+  "title": "Lucky Boundaries",
+  "url": "https://www.codechef.com/problems/ICM0013",
+  "rating": 1112,
+  "topics": [
+    {
+      "name": "Modular Arithmetic",
+      "slug": "modular-arithmetic"
+    },
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Observation",
+      "slug": "observation"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1287629931,
+    "solvedAt": "2026-06-09T16:43:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.4M",
+    "memoryBytes": 3565158
+  },
+  "solves": [
+    {
+      "id": 1278777466,
+      "solvedAt": "2026-05-17T16:22:00Z"
+    },
+    {
+      "id": 1287629931,
+      "solvedAt": "2026-06-09T16:43:00Z"
+    }
+  ]
+}

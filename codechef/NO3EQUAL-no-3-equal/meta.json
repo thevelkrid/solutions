@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "NO3EQUAL",
+  "contest": "START241D",
+  "slug": "no-3-equal",
+  "title": "No 3 Equal",
+  "url": "https://www.codechef.com/problems/NO3EQUAL",
+  "rating": 1064,
+  "topics": [
+    {
+      "name": "greedy",
+      "slug": "greedy"
+    },
+    {
+      "name": "start241",
+      "slug": "start241"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1285416270,
+    "solvedAt": "2026-06-03T15:20:56Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1285416270,
+      "solvedAt": "2026-06-03T15:20:00Z"
+    }
+  ]
+}
