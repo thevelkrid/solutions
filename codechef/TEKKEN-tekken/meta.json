@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "TEKKEN",
+  "contest": "PRACTICE",
+  "slug": "tekken",
+  "title": "Tekken",
+  "url": "https://www.codechef.com/problems/TEKKEN",
+  "rating": 947,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1288428732,
+    "solvedAt": "2026-06-11T17:24:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1285832426,
+      "solvedAt": "2026-06-04T17:47:00Z"
+    },
+    {
+      "id": 1288428732,
+      "solvedAt": "2026-06-11T17:24:00Z"
+    }
+  ]
+}
