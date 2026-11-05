@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SEVENRINGS",
+  "contest": "PRACTICE",
+  "slug": "7-rings",
+  "title": "7 Rings",
+  "url": "https://www.codechef.com/problems/SEVENRINGS",
+  "rating": 568,
+  "topics": [
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1387359908,
+    "solvedAt": "2026-11-05T14:19:24Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1387359908,
+      "solvedAt": "2026-11-05T14:19:00Z"
+    }
+  ]
+}

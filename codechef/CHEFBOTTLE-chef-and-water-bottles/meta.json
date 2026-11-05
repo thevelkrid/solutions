@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHEFBOTTLE",
+  "contest": "PRACTICE",
+  "slug": "chef-and-water-bottles",
+  "title": "Chef and Water Bottles",
+  "url": "https://www.codechef.com/problems/CHEFBOTTLE",
+  "rating": 662,
+  "topics": [
+    {
+      "name": "Inbuilt functions",
+      "slug": "inbuilt-functions"
+    },
+    {
+      "name": "Integer Division",
+      "slug": "integer-division"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1370378703,
+    "solvedAt": "2026-10-06T18:19:58Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1370378703,
+      "solvedAt": "2026-10-06T18:19:00Z"
+    }
+  ]
+}

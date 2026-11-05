@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SQPAPER",
+  "contest": "START247D",
+  "slug": "square-paper",
+  "title": "Square Paper",
+  "url": "https://www.codechef.com/problems/SQPAPER",
+  "rating": 141,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start247",
+      "slug": "start247"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1307590721,
+    "solvedAt": "2026-07-15T14:33:55Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1307590721,
+      "solvedAt": "2026-07-15T14:33:00Z"
+    }
+  ]
+}
