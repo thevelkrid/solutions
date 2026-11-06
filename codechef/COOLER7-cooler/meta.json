@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "COOLER7",
+  "contest": "PRACTICE",
+  "slug": "cooler",
+  "title": "Cooler",
+  "url": "https://www.codechef.com/problems/COOLER7",
+  "rating": 555,
+  "topics": [
+    {
+      "name": "start234",
+      "slug": "start234"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1387519298,
+    "solvedAt": "2026-11-05T20:10:26Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1387519298,
+      "solvedAt": "2026-11-05T20:10:00Z"
+    }
+  ]
+}

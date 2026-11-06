@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DECINC",
+  "contest": "PRACTICE",
+  "slug": "decrement-or-increment",
+  "title": "Decrement OR Increment",
+  "url": "https://www.codechef.com/problems/DECINC",
+  "rating": 520,
+  "topics": [
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1387361527,
+    "solvedAt": "2026-11-05T14:22:23Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.8M",
+    "memoryBytes": 3984589
+  },
+  "solves": [
+    {
+      "id": 1387361527,
+      "solvedAt": "2026-11-05T14:22:00Z"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHOCCUT",
+  "contest": "PRACTICE",
+  "slug": "chocolate-cutting",
+  "title": "Chocolate Cutting",
+  "url": "https://www.codechef.com/problems/CHOCCUT",
+  "rating": 512,
+  "topics": [
+    {
+      "name": "start258",
+      "slug": "start258"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1387363609,
+    "solvedAt": "2026-11-05T14:25:58Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1387363609,
+      "solvedAt": "2026-11-05T14:25:00Z"
+    }
+  ]
+}

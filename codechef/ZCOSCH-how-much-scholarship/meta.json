@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ZCOSCH",
+  "contest": "PRACTICE",
+  "slug": "how-much-scholarship",
+  "title": "How much Scholarship",
+  "url": "https://www.codechef.com/problems/ZCOSCH",
+  "rating": 520,
+  "topics": [
+    {
+      "name": "Case work",
+      "slug": "case-work"
+    },
+    {
+      "name": "Conditional Statements",
+      "slug": "conditional-statements"
+    },
+    {
+      "name": "Special",
+      "slug": "special"
+    },
+    {
+      "name": "Basic Programming Concepts",
+      "slug": "basic-programming-concepts"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1387376523,
+    "solvedAt": "2026-11-05T14:49:47Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1387376523,
+      "solvedAt": "2026-11-05T14:49:00Z"
+    }
+  ]
+}

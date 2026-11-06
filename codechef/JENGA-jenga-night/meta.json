@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "JENGA",
+  "contest": "PRACTICE",
+  "slug": "jenga-night",
+  "title": "Jenga Night",
+  "url": "https://www.codechef.com/problems/JENGA",
+  "rating": 613,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1387982793,
+    "solvedAt": "2026-11-06T20:56:54Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.01 s",
+    "runtimeMs": 10,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1387982793,
+      "solvedAt": "2026-11-06T20:56:00Z"
+    }
+  ]
+}
