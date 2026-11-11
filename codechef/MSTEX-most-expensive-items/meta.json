@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "MSTEX",
+  "contest": "PRACTICE",
+  "slug": "most-expensive-items",
+  "title": "Most Expensive Items",
+  "url": "https://www.codechef.com/problems/MSTEX",
+  "rating": 635,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1388295143,
+    "solvedAt": "2026-11-07T21:38:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1388295143,
+      "solvedAt": "2026-11-07T21:38:00Z"
+    }
+  ]
+}

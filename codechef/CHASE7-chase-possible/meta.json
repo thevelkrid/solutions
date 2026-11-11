@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "CHASE7",
+  "contest": "START264D",
+  "slug": "chase-possible",
+  "title": "Chase Possible",
+  "url": "https://www.codechef.com/problems/CHASE7",
+  "rating": 235,
+  "topics": [
+    {
+      "name": "start264",
+      "slug": "start264"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1389687861,
+    "solvedAt": "2026-11-11T14:34:33Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1389687861,
+      "solvedAt": "2026-11-11T14:34:00Z"
+    }
+  ]
+}

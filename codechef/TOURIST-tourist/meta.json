@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "TOURIST",
+  "contest": "PRACTICE",
+  "slug": "tourist",
+  "title": "Tourist",
+  "url": "https://www.codechef.com/problems/TOURIST",
+  "rating": 706,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start207",
+      "slug": "start207"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1388913817,
+    "solvedAt": "2026-11-09T18:58:52Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1388518255,
+      "solvedAt": "2026-11-08T21:53:00Z"
+    },
+    {
+      "id": 1388913817,
+      "solvedAt": "2026-11-09T18:58:00Z"
+    }
+  ]
+}
