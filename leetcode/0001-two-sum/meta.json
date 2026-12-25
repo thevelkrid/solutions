@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "number": 1,
+  "slug": "two-sum",
+  "title": "Two Sum",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Hash Table",
+      "slug": "hash-table"
+    }
+  ],
+  "acceptance": 58.3,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2073733790,
+    "solvedAt": "2026-07-19T17:13:22Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "14.8 MB",
+    "memoryBytes": 14760000,
+    "memoryBeats": 55.02
+  },
+  "solves": [
+    {
+      "id": 2018205228,
+      "solvedAt": "2026-05-31T13:36:56Z"
+    },
+    {
+      "id": 2019407523,
+      "solvedAt": "2026-06-01T17:51:33Z"
+    },
+    {
+      "id": 2027266539,
+      "solvedAt": "2026-06-09T08:22:41Z"
+    },
+    {
+      "id": 2028887121,
+      "solvedAt": "2026-06-10T17:07:50Z"
+    },
+    {
+      "id": 2053052578,
+      "solvedAt": "2026-07-02T05:19:07Z"
+    },
+    {
+      "id": 2053071414,
+      "solvedAt": "2026-07-02T05:36:25Z"
+    },
+    {
+      "id": 2069022476,
+      "solvedAt": "2026-07-15T18:23:24Z"
+    },
+    {
+      "id": 2073733790,
+      "solvedAt": "2026-07-19T17:13:22Z"
+    }
+  ]
+}

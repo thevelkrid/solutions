@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "number": 704,
+  "slug": "binary-search",
+  "title": "Binary Search",
+  "url": "https://leetcode.com/problems/binary-search/",
+  "difficulty": "Easy",
+  "topics": [
+    {
+      "name": "Array",
+      "slug": "array"
+    },
+    {
+      "name": "Binary Search",
+      "slug": "binary-search"
+    }
+  ],
+  "acceptance": 61.5,
+  "file": "solution.cpp",
+  "latest": {
+    "id": 2077621104,
+    "solvedAt": "2026-07-22T19:44:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 ms",
+    "runtimeMs": 0,
+    "runtimeBeats": 100,
+    "memory": "31.5 MB",
+    "memoryBytes": 31452000,
+    "memoryBeats": 16.93
+  },
+  "solves": [
+    {
+      "id": 2051536885,
+      "solvedAt": "2026-06-30T17:52:57Z"
+    },
+    {
+      "id": 2070166281,
+      "solvedAt": "2026-07-16T16:51:19Z"
+    },
+    {
+      "id": 2077621104,
+      "solvedAt": "2026-07-22T19:44:03Z"
+    }
+  ]
+}
