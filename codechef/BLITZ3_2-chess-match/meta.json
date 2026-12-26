@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "BLITZ3_2",
+  "contest": "PRACTICE",
+  "slug": "chess-match",
+  "title": "Chess Match",
+  "url": "https://www.codechef.com/problems/BLITZ3_2",
+  "rating": 998,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "ad-hoc",
+      "slug": "ad-hoc"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
+      "name": "Algorithms",
+      "slug": "algorithms"
+    },
+    {
+      "name": "Constructive",
+      "slug": "constructive"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1414283817,
+    "solvedAt": "2026-12-26T14:55:03Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.17 s",
+    "runtimeMs": 170,
+    "memory": "3.5M",
+    "memoryBytes": 3670016
+  },
+  "solves": [
+    {
+      "id": 1414283817,
+      "solvedAt": "2026-12-26T14:55:22Z"
+    }
+  ]
+}
