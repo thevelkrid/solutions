@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "ADVITIYA3",
+  "contest": "PRACTICE",
+  "slug": "cookie-day",
+  "title": "Cookie Day",
+  "url": "https://www.codechef.com/problems/ADVITIYA3",
+  "rating": 995,
+  "topics": [
+    {
+      "name": "Basic Math",
+      "slug": "basic-math"
+    },
+    {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1414324668,
+    "solvedAt": "2026-12-26T18:21:11Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1414324668,
+      "solvedAt": "2026-12-26T18:21:11Z"
+    }
+  ]
+}
