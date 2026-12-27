@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SBTG",
+  "contest": "PRACTICE",
+  "slug": "sabotage",
+  "title": "Sabotage",
+  "url": "https://www.codechef.com/problems/SBTG",
+  "rating": 984,
+  "topics": [
+    {
+      "name": "cakewalk",
+      "slug": "cakewalk"
+    },
+    {
+      "name": "start208",
+      "slug": "start208"
+    }
+  ],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1414503655,
+    "solvedAt": "2026-12-27T19:11:57Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0.05 s",
+    "runtimeMs": 50,
+    "memory": "3.6M",
+    "memoryBytes": 3774874
+  },
+  "solves": [
+    {
+      "id": 1414503655,
+      "solvedAt": "2026-12-27T19:11:57Z"
+    }
+  ]
+}
