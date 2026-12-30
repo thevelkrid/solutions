@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "SHORTYR",
+  "contest": "START271D",
+  "slug": "short-year",
+  "title": "Short Year",
+  "url": "https://www.codechef.com/problems/SHORTYR",
+  "rating": null,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1416485344,
+    "solvedAt": "2026-12-30T14:40:12Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1416485344,
+      "solvedAt": "2026-12-30T15:40:04Z"
+    }
+  ]
+}
