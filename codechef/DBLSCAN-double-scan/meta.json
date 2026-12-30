@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "platform": "codechef",
+  "problem": "DBLSCAN",
+  "contest": "START271D",
+  "slug": "double-scan",
+  "title": "Double Scan",
+  "url": "https://www.codechef.com/problems/DBLSCAN",
+  "rating": null,
+  "topics": [],
+  "file": "solution.cpp",
+  "latest": {
+    "id": 1416503861,
+    "solvedAt": "2026-12-30T14:49:53Z",
+    "lang": "cpp",
+    "langName": "C++",
+    "runtime": "0 s",
+    "runtimeMs": 0,
+    "memory": "3.7M",
+    "memoryBytes": 3879731
+  },
+  "solves": [
+    {
+      "id": 1416503861,
+      "solvedAt": "2026-12-30T15:40:04Z"
+    }
+  ]
+}
