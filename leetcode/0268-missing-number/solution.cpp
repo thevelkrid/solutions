@@ -3,20 +3,18 @@ public:
     int missingNumber(vector<int>& nums) {
         int n=nums.size();
 
-        for(int i=0; i<=n; i++)
+        vector<int> arr(n+1,0);
+        for(int i=0; i<n; i++)
         {
-            int flag=0;
+            arr[nums[i]]=1;
+        }
 
-            for(int j=0; j<n; j++)
+        for(int i=0; i<(n+1); i++)
+        {
+            if(arr[i]==0)
             {
-                if(nums[j]==i)
-                {
-                    flag=1;
-                    break;
-                }
+                return i;
             }
-
-            if(flag==0) return i;
         }
         return -1;
     }
