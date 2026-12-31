@@ -2,14 +2,14 @@ class Solution {
 public:
     int missingNumber(vector<int>& nums) {
         int n=nums.size();
-
-        int s1,s2=0;
-        s1=(n*(n+1))/2;
+        int xor1=0,xor2=0;
         for(int i=0; i<n; i++)
         {
-            s2=s2+nums[i];
+            xor1=(i+1)^xor1;
+            xor2=nums[i]^xor2;
         }
 
-        return s1-s2;
+        return xor1^xor2;
+
     }
 };
