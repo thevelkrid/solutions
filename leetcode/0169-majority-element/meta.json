@@ -34,15 +34,15 @@
   "acceptance": 66.6,
   "file": "solution.cpp",
   "latest": {
-    "id": 2230211164,
-    "solvedAt": "2027-01-02T12:01:25Z",
+    "id": 2230222880,
+    "solvedAt": "2027-01-02T12:21:20Z",
     "lang": "cpp",
     "langName": "C++",
-    "runtime": "1 ms",
-    "runtimeMs": 1,
-    "runtimeBeats": 54.77,
-    "memory": "42 MB",
-    "memoryBytes": 42020000,
+    "runtime": "2 ms",
+    "runtimeMs": 2,
+    "runtimeBeats": 41.1,
+    "memory": "42.1 MB",
+    "memoryBytes": 42060000,
     "memoryBeats": 70.2
   },
   "solves": [
@@ -77,6 +77,10 @@
     {
       "id": 2230211164,
       "solvedAt": "2027-01-02T12:01:24Z"
+    },
+    {
+      "id": 2230222880,
+      "solvedAt": "2027-01-02T12:21:20Z"
     }
   ]
 }
