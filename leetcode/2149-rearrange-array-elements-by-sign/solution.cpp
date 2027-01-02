@@ -2,19 +2,19 @@ class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
         
-        int p=0, n=1;
+        int pos=0, neg=1;
         vector<int> ans(nums.size());
         for(int i=0; i<nums.size(); i++)
         {
             if(nums[i]>0)
             {
-                ans[p]=nums[i];
-                p+=2;
+                ans[pos]=nums[i];
+                pos+=2;
             }
             else
             {
-                ans[n]=nums[i];
-                n+=2;
+                ans[neg]=nums[i];
+                neg+=2;
             }
         }
 
