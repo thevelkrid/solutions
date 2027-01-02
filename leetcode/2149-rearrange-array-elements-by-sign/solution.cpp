@@ -10,19 +10,11 @@ public:
             else nev.push_back(nums[i]);
         }
 
-        int p=0,q=0;
-        for(int i=0; i<nums.size(); i++)
+        for(int i=0; i<nums.size()/2; i++)
         {
-            if((i+1)%2!=0)
-            {
-                nums[i]=pos[p];
-                p++;
-            } 
-            else
-            {
-                nums[i]=nev[q];
-                q++;
-            }
+            nums[i*2]=pos[i];
+            
+            nums[(2*i)+1]=nev[i];
         }
         return nums;
     }
