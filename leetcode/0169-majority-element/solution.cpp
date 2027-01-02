@@ -7,16 +7,21 @@ public:
             if(cnt==0)
             {
                 ele=nums[i];
-                cnt++;
-                continue;
+                cnt=1;
             }
-
-            if(nums[i]==ele)
-            {
-                cnt++;
-            }
+            else if(nums[i]==ele) cnt++;
             else cnt--;
         }
-        return ele;
+
+        int cnt1=0;
+        for(int i=0; i<nums.size(); i++)
+        {
+            if(nums[i]==ele) cnt1++;
+        }
+
+        if(cnt1>(nums.size()/2)) return ele;
+        else return -1;
+
+
     }
 };
