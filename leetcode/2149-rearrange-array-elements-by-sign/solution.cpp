@@ -2,20 +2,22 @@ class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
         
-        vector<int> pos;
-        vector<int> nev;
+        int p=0, n=1;
+        vector<int> ans(nums.size());
         for(int i=0; i<nums.size(); i++)
         {
-            if(nums[i]>0) pos.push_back(nums[i]);
-            else nev.push_back(nums[i]);
+            if(nums[i]>0)
+            {
+                ans[p]=nums[i];
+                p+=2;
+            }
+            else
+            {
+                ans[n]=nums[i];
+                n+=2;
+            }
         }
 
-        for(int i=0; i<nums.size()/2; i++)
-        {
-            nums[i*2]=pos[i];
-            
-            nums[(2*i)+1]=nev[i];
-        }
-        return nums;
+        return ans;
     }
 };
